@@ -1,0 +1,202 @@
+[
+  {
+    "account_id": "ACC_00001",
+    "risk_score": 0.8712
+  },
+  {
+    "account_id": "ACC_00002",
+    "risk_score": 0.8894
+  },
+  {
+    "account_id": "ACC_00003",
+    "risk_score": 0.9293
+  },
+  {
+    "account_id": "ACC_00004",
+    "risk_score": 0.7274
+  },
+  {
+    "account_id": "ACC_00005",
+    "risk_score": 0.9905
+  },
+  {
+    "account_id": "ACC_00006",
+    "risk_score": 0.8645
+  },
+  {
+    "account_id": "ACC_00007",
+    "risk_score": 0.7171
+  },
+  {
+    "account_id": "ACC_00008",
+    "risk_score": 0.9301
+  },
+  {
+    "account_id": "ACC_00009",
+    "risk_score": 0.9411
+  },
+  {
+    "account_id": "ACC_00010",
+    "risk_score": 0.9195
+  },
+  {
+    "account_id": "ACC_00011",
+    "risk_score": 0.7246
+  },
+  {
+    "account_id": "ACC_00012",
+    "risk_score": 0.9072
+  },
+  {
+    "account_id": "ACC_00013",
+    "risk_score": 0.9806
+  },
+  {
+    "account_id": "ACC_00014",
+    "risk_score": 0.7973
+  },
+  {
+    "account_id": "ACC_00015",
+    "risk_score": 0.7532
+  },
+  {
+    "account_id": "ACC_00016",
+    "risk_score": 0.9394
+  },
+  {
+    "account_id": "ACC_00017",
+    "risk_score": 0.9567
+  },
+  {
+    "account_id": "ACC_00018",
+    "risk_score": 0.8924
+  },
+  {
+    "account_id": "ACC_00019",
+    "risk_score": 0.874
+  },
+  {
+    "account_id": "ACC_00020",
+    "risk_score": 0.9953
+  },
+  {
+    "account_id": "ACC_00021",
+    "risk_score": 0.9195
+  },
+  {
+    "account_id": "ACC_00022",
+    "risk_score": 0.7838
+  },
+  {
+    "account_id": "ACC_00023",
+    "risk_score": 0.8613
+  },
+  {
+    "account_id": "ACC_00024",
+    "risk_score": 0.9628
+  },
+  {
+    "account_id": "ACC_00025",
+    "risk_score": 0.8001
+  },
+  {
+    "account_id": "ACC_00026",
+    "risk_score": 0.7643
+  },
+  {
+    "account_id": "ACC_00027",
+    "risk_score": 0.9872
+  },
+  {
+    "account_id": "ACC_00028",
+    "risk_score": 0.8517
+  },
+  {
+    "account_id": "ACC_00029",
+    "risk_score": 0.9484
+  },
+  {
+    "account_id": "ACC_00030",
+    "risk_score": 0.797
+  },
+  {
+    "account_id": "ACC_00031",
+    "risk_score": 0.9953
+  },
+  {
+    "account_id": "ACC_00032",
+    "risk_score": 0.9365
+  },
+  {
+    "account_id": "ACC_00033",
+    "risk_score": 0.7097
+  },
+  {
+    "account_id": "ACC_00034",
+    "risk_score": 0.9417
+  },
+  {
+    "account_id": "ACC_00035",
+    "risk_score": 0.8676
+  },
+  {
+    "account_id": "ACC_00036",
+    "risk_score": 0.7678
+  },
+  {
+    "account_id": "ACC_00037",
+    "risk_score": 0.9409
+  },
+  {
+    "account_id": "ACC_00038",
+    "risk_score": 0.8
+  },
+  {
+    "account_id": "ACC_00039",
+    "risk_score": 0.9199
+  },
+  {
+    "account_id": "ACC_00040",
+    "risk_score": 0.8586
+  },
+  {
+    "account_id": "ACC_00041",
+    "risk_score": 0.7884
+  },
+  {
+    "account_id": "ACC_00042",
+    "risk_score": 0.9466
+  },
+  {
+    "account_id": "ACC_00043",
+    "risk_score": 0.7326
+  },
+  {
+    "account_id": "ACC_00044",
+    "risk_score": 0.8462
+  },
+  {
+    "account_id": "ACC_00045",
+    "risk_score": 0.8062
+  },
+  {
+    "account_id": "ACC_00046",
+    "risk_score": 0.7681
+  },
+  {
+    "account_id": "ACC_00047",
+    "risk_score": 0.8331
+  },
+  {
+    "account_id": "ACC_00048",
+    "risk_score": 0.7521
+  },
+  {
+    "account_id": "ACC_00049",
+    "risk_score": 0.7127
+  },
+  {
+    "account_id": "ACC_00050",
+    "risk_score": 0.7663
+  }
+]
